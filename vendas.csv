@@ -1,0 +1,5 @@
+﻿id,data,produto,valor,cliente
+1,2023-01-01,Notebook,3500.00,Joao
+2,2023-01-02,Mouse,50.00,Maria
+3,2023-01-03,Teclado,150.00,Jose
+4,2023-01-04,Monitor,1200.00,Ana
