@@ -20,12 +20,14 @@ Construir um pipeline de dados automatizado para ingestão de arquivos de vendas
 ### 1. Ingestão no S3
 Aqui podemos ver o arquivo `vendas.csv` salvo corretamente na pasta `raw/` do Data Lake:
 
-![Arquivo carregado no S3](./img/s3_bucket.png)
+![Resultado da Query no Athena](./img/athena_query.png)
 
 ### 2. Consulta Analítica no Athena
 Abaixo, a query SQL executada diretamente no arquivo CSV, retornando o total de vendas por produto:
 
-![Resultado da Query no Athena](./img/athena_query.png)
+![Arquivo carregado no S3](./img/s3_bucket.png)
+
+
 
 ## 🚀 Como Executar
 1. Clone o repositório.
