@@ -4,7 +4,6 @@
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Amazon S3](https://img.shields.io/badge/Amazon%20S3-FF9900?style=for-the-badge&logo=amazon-s3&logoColor=white)
 ![Boto3](https://img.shields.io/badge/Boto3-SDK-blueviolet?style=for-the-badge&logo=python&logoColor=white)
-![Security](https://img.shields.io/badge/Security-Env%20Vars-success?style=for-the-badge)
 
 </div>
 
